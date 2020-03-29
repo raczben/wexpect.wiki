@@ -10,7 +10,7 @@ First, be sure, that you use wexpect [v3.3.0][4] or higher.
 
 ### Use new-structured wexpect
 
-First, the legacy-wexpect does not support pyinstaller (and it will *not* support in the future.) So switch to one fo the new-structured wexpect, by setting the `WEXPECT_SPAWN_CLASS` environment variable to `SpawnPipe`. Enter `set WEXPECT_SPAWN_CLASS=SpawnPipe` in Windows' CMD, or write`os.environ['WEXPECT_SPAWN_CLASS']=SpawnPipe` in python before importing wexpect. After this modification, please test your code without pyinstaller, because some feature has not been implemented in `SpawnPipe`.
+First, the legacy-wexpect does not support pyinstaller (and it will *not* support in the future.) So switch to one fo the new-structured wexpect, by setting the `WEXPECT_SPAWN_CLASS` environment variable to `SpawnPipe`. Enter `set WEXPECT_SPAWN_CLASS=SpawnPipe` in Windows' CMD, or write`os.environ['WEXPECT_SPAWN_CLASS']='SpawnPipe'` in python before importing wexpect. After this modification, please test your code without pyinstaller, because some feature has not been implemented in `SpawnPipe`.
 
 ### Create wexpect executable
 
