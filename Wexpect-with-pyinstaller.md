@@ -6,11 +6,9 @@ The legacy wexpect was compatible with [py2exe][1], but the latest version of py
 
 ### Version
 
-First, be sure, that you use wexpect [v3.3.0][4] or higher.
+Upgrade your wexpect to [v4.0.0][6] or higher. This is the first version that uses the new-structured spawn class as the default spawn class.
 
-### Use new-structured wexpect
-
-First, the legacy-wexpect does not support pyinstaller (and it will *not* support in the future.) So switch to one fo the new-structured wexpect, by setting the `WEXPECT_SPAWN_CLASS` environment variable to `SpawnPipe`. Enter `set WEXPECT_SPAWN_CLASS=SpawnPipe` in Windows' CMD, or write`os.environ['WEXPECT_SPAWN_CLASS']='SpawnPipe'` in python before importing wexpect. After this modification, please test your code without pyinstaller, because some feature has not been implemented in `SpawnPipe`.
+(You can use the pyinstaller from wexpect [v3.3.0][4], but in this case, you have to choose the new-structured spawn class by setting the `WEXPECT_SPAWN_CLASS` environment variable to `SpawnPipe`.)
 
 ### Create wexpect executable
 
@@ -37,3 +35,4 @@ dist
 [3]: https://www.pyinstaller.org/
 [4]: https://pypi.org/project/wexpect/3.3.0/
 [5]: https://github.com/raczben/wexpect/archive/master.zip
+[6]: https://pypi.org/project/wexpect/4.0.0/
